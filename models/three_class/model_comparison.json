@@ -1,0 +1,259 @@
+{
+  "best": "random_forest",
+  "models": {
+    "random_forest": {
+      "model": "Random Forest",
+      "test_accuracy": 0.9842,
+      "test_macro_precision": 0.9828,
+      "test_macro_recall": 0.9811,
+      "test_macro_f1": 0.982,
+      "val_macro_f1": 0.9794,
+      "best_params": {
+        "n_estimators": 300,
+        "max_depth": 20,
+        "min_samples_leaf": 1
+      },
+      "train_seconds": 0.45,
+      "latency_ms_per_frame": 4.34,
+      "n_samples": 19970,
+      "split": {
+        "train": 11982,
+        "val": 3994,
+        "test": 3994
+      },
+      "dataset": "exercise_angles.csv",
+      "confusion_matrix": [
+        [
+          1027,
+          3,
+          12
+        ],
+        [
+          5,
+          1941,
+          7
+        ],
+        [
+          17,
+          19,
+          963
+        ]
+      ],
+      "classification_report": {
+        "Jumping Jacks": {
+          "precision": 0.9790276453765491,
+          "recall": 0.9856046065259118,
+          "f1-score": 0.9823051171688187,
+          "support": 1042.0
+        },
+        "Push Ups": {
+          "precision": 0.9887926642893531,
+          "recall": 0.9938556067588326,
+          "f1-score": 0.991317671092952,
+          "support": 1953.0
+        },
+        "Squats": {
+          "precision": 0.9806517311608961,
+          "recall": 0.963963963963964,
+          "f1-score": 0.9722362443210499,
+          "support": 999.0
+        },
+        "accuracy": 0.9842263395092639,
+        "macro avg": {
+          "precision": 0.9828240136089327,
+          "recall": 0.9811413924162361,
+          "f1-score": 0.9819530108609401,
+          "support": 3994.0
+        },
+        "weighted avg": {
+          "precision": 0.9842088030218342,
+          "recall": 0.9842263395092639,
+          "f1-score": 0.9841936283953864,
+          "support": 3994.0
+        }
+      },
+      "feature_importance": {
+        "Shoulder_Angle": 0.1056,
+        "Elbow_Angle": 0.1828,
+        "Hip_Angle": 0.1284,
+        "Knee_Angle": 0.1269,
+        "Ankle_Angle": 0.4181,
+        "Shoulder_Ground_Angle": 0.0,
+        "Elbow_Ground_Angle": 0.0001,
+        "Hip_Ground_Angle": 0.0037,
+        "Knee_Ground_Angle": 0.0148,
+        "Ankle_Ground_Angle": 0.0197,
+        "Side": 0.0
+      }
+    },
+    "svm": {
+      "model": "Support Vector Machine",
+      "test_accuracy": 0.9757,
+      "test_macro_precision": 0.9717,
+      "test_macro_recall": 0.9715,
+      "test_macro_f1": 0.9716,
+      "val_macro_f1": 0.9708,
+      "best_params": {
+        "C": 100,
+        "gamma": 0.3
+      },
+      "train_seconds": 1.44,
+      "latency_ms_per_frame": 0.31,
+      "n_samples": 19970,
+      "split": {
+        "train": 11982,
+        "val": 3994,
+        "test": 3994
+      },
+      "dataset": "exercise_angles.csv",
+      "confusion_matrix": [
+        [
+          1019,
+          4,
+          19
+        ],
+        [
+          9,
+          1931,
+          13
+        ],
+        [
+          35,
+          17,
+          947
+        ]
+      ],
+      "classification_report": {
+        "Jumping Jacks": {
+          "precision": 0.9586077140169332,
+          "recall": 0.9779270633397313,
+          "f1-score": 0.9681710213776722,
+          "support": 1042.0
+        },
+        "Push Ups": {
+          "precision": 0.9892418032786885,
+          "recall": 0.9887352790578597,
+          "f1-score": 0.9889884763124199,
+          "support": 1953.0
+        },
+        "Squats": {
+          "precision": 0.9673135852911133,
+          "recall": 0.9479479479479479,
+          "f1-score": 0.9575328614762386,
+          "support": 999.0
+        },
+        "accuracy": 0.9757135703555333,
+        "macro avg": {
+          "precision": 0.9717210341955783,
+          "recall": 0.9715367634485129,
+          "f1-score": 0.9715641197221103,
+          "support": 3994.0
+        },
+        "weighted avg": {
+          "precision": 0.9757648351313835,
+          "recall": 0.9757135703555333,
+          "f1-score": 0.9756895410937538,
+          "support": 3994.0
+        }
+      },
+      "feature_importance": {
+        "Shoulder_Angle": 0.1911,
+        "Elbow_Angle": 0.1694,
+        "Hip_Angle": 0.2032,
+        "Knee_Angle": 0.2008,
+        "Ankle_Angle": 0.4204,
+        "Shoulder_Ground_Angle": 0.0,
+        "Elbow_Ground_Angle": 0.0015,
+        "Hip_Ground_Angle": 0.014,
+        "Knee_Ground_Angle": 0.034,
+        "Ankle_Ground_Angle": 0.0491,
+        "Side": 0.0
+      }
+    },
+    "gradient_boosting": {
+      "model": "Gradient Boosting",
+      "test_accuracy": 0.984,
+      "test_macro_precision": 0.983,
+      "test_macro_recall": 0.9808,
+      "test_macro_f1": 0.9819,
+      "val_macro_f1": 0.9795,
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_iter": 200,
+        "max_leaf_nodes": 63
+      },
+      "train_seconds": 1.01,
+      "latency_ms_per_frame": 2.2,
+      "n_samples": 19970,
+      "split": {
+        "train": 11982,
+        "val": 3994,
+        "test": 3994
+      },
+      "dataset": "exercise_angles.csv",
+      "confusion_matrix": [
+        [
+          1027,
+          4,
+          11
+        ],
+        [
+          6,
+          1941,
+          6
+        ],
+        [
+          16,
+          21,
+          962
+        ]
+      ],
+      "classification_report": {
+        "Jumping Jacks": {
+          "precision": 0.9790276453765491,
+          "recall": 0.9856046065259118,
+          "f1-score": 0.9823051171688187,
+          "support": 1042.0
+        },
+        "Push Ups": {
+          "precision": 0.9872838250254323,
+          "recall": 0.9938556067588326,
+          "f1-score": 0.990558816024496,
+          "support": 1953.0
+        },
+        "Squats": {
+          "precision": 0.982635342185904,
+          "recall": 0.9629629629629629,
+          "f1-score": 0.9726996966632963,
+          "support": 999.0
+        },
+        "accuracy": 0.9839759639459189,
+        "macro avg": {
+          "precision": 0.9829822708626285,
+          "recall": 0.9808077254159024,
+          "f1-score": 0.9818545432855371,
+          "support": 3994.0
+        },
+        "weighted avg": {
+          "precision": 0.9839671566351406,
+          "recall": 0.9839759639459189,
+          "f1-score": 0.9839384819109621,
+          "support": 3994.0
+        }
+      },
+      "feature_importance": {
+        "Shoulder_Angle": 0.116,
+        "Elbow_Angle": 0.1199,
+        "Hip_Angle": 0.1058,
+        "Knee_Angle": 0.0947,
+        "Ankle_Angle": 0.4401,
+        "Shoulder_Ground_Angle": 0.0,
+        "Elbow_Ground_Angle": 0.0,
+        "Hip_Ground_Angle": 0.0001,
+        "Knee_Ground_Angle": 0.0009,
+        "Ankle_Ground_Angle": 0.0005,
+        "Side": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-ink-950: #070b16;
+  --color-ink-900: #0c1222;
+  --color-ink-800: #131b2f;
+  --color-ink-700: #1c2640;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-ink-950 text-slate-200 antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgb(99 102 241 / 0.16), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgb(34 211 238 / 0.10), transparent 60%);
+  background-attachment: fixed;
+}
+
+@utility card { @apply rounded-2xl border border-white/10 bg-ink-900/70 p-5 shadow-xl shadow-black/20 backdrop-blur; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-primary { @apply btn bg-gradient-to-r from-indigo-500 to-cyan-500 text-white shadow-lg shadow-indigo-500/25 hover:brightness-110; }
+@utility btn-ghost { @apply btn border border-white/10 bg-white/5 text-slate-200 hover:bg-white/10; }
+@utility btn-danger { @apply btn border border-rose-500/30 bg-rose-500/10 text-rose-300 hover:bg-rose-500/20; }
+@utility input { @apply rounded-lg border border-white/10 bg-ink-800 px-3 py-2 text-sm text-slate-100 outline-none focus:border-indigo-400; }
+@utility label { @apply text-xs font-medium uppercase tracking-wider text-slate-400; }
+.table-base { @apply w-full text-left text-sm; }
+.table-base th { @apply border-b border-white/10 px-3 py-2 text-xs font-semibold uppercase tracking-wider text-slate-400; }
+.table-base td { @apply border-b border-white/5 px-3 py-2.5; }
+@utility gradient-text { @apply bg-gradient-to-r from-indigo-300 via-sky-300 to-cyan-300 bg-clip-text text-transparent; }
+
+@keyframes rep-pop {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+  25% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1); }
+}
+.rep-pop { animation: rep-pop 0.9s ease-out forwards; }
+
+@keyframes count-in {
+  0% { opacity: 0; transform: scale(2); }
+  30% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+.count-in { animation: count-in 1s ease-out forwards; }
+
+@media print {
+  body { background: white; color: black; }
+  .no-print { display: none !important; }
+}

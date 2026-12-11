@@ -1,0 +1,15 @@
+.venv/
+.venv-win/
+__pycache__/
+*.pyc
+.env
+uploads/*
+outputs/*
+!uploads/.gitkeep
+!outputs/.gitkeep
+.pytest_cache/
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+data/history.jsonl
+test/biceps_curls_3_barbell.mp4
